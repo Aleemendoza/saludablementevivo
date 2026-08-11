@@ -1,4 +1,4 @@
-# Saludablemente Vivo
+# Semilla
 
 Plataforma de alimentos saludables construida con Next.js 15, TypeScript estricto, Supabase y Mercado Pago.
 

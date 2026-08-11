@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import type { CartLine, CartState } from "@/lib/cart/types";
-const KEY = "sv.cart.v1";
+const KEY = "semilla.cart.v1";
 type CartContextValue = CartState & { hydrated: boolean; add(line: Omit<CartLine, "quantity">): void; setQuantity(kind: CartLine["kind"], id: string, quantity: number): void; remove(kind: CartLine["kind"], id: string): void; setCoupon(code?: string): void; clear(): void };
 const CartContext = createContext<CartContextValue | null>(null);
 export function CartProvider({ children }: { children: ReactNode }) {

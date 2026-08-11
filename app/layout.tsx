@@ -6,10 +6,10 @@ import "./catalog.css";
 import { CartProvider } from "./cart-provider";
 
 export const metadata: Metadata = {
-  title: "Saludablemente Vivo | Elegí comer mejor",
+  title: "Semilla | Elegí comer mejor",
   description: "Alimentos naturales cuidadosamente seleccionados y envasados al vacío.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000"),
-  openGraph: { type: "website", locale: "es_AR", siteName: "Saludablemente Vivo", title: "Saludablemente Vivo | Elegí comer mejor", description: "Alimentos naturales cuidadosamente seleccionados y envasados al vacío." },
+  openGraph: { type: "website", locale: "es_AR", siteName: "Semilla", title: "Semilla | Elegí comer mejor", description: "Alimentos naturales cuidadosamente seleccionados y envasados al vacío." },
   twitter: { card: "summary_large_image" },
 };
 

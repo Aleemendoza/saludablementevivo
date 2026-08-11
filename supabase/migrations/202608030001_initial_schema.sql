@@ -1,4 +1,4 @@
--- Saludablemente Vivo: transactional schema. Apply with `supabase db push`.
+-- Semilla: transactional schema. Apply with `supabase db push`.
 create extension if not exists pgcrypto;
 create extension if not exists citext;
 

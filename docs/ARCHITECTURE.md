@@ -1,4 +1,4 @@
-# Arquitectura de Saludablemente Vivo
+# Arquitectura de Semilla
 
 ## Principios
 
